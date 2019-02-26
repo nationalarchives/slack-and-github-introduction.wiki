@@ -1,7 +1,7 @@
 # Rough agenda
 This is the first draft agenda when I was asked to do this _intro_ - most of it is covered in the [project board] but I'm popping it here to try an cover anything I might have missed.
 
-##Slack
+## Slack
 ### WHAT IS SLACK
  * a communication tool
  * a discussion tool
