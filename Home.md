@@ -1,1 +1,1 @@
-Welcome to the slack-and-github-introduction wiki!
+* **[[An introduction to Slack and Github]]**
