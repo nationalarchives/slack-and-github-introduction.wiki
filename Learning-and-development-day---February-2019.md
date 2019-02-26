@@ -39,10 +39,10 @@ This is the first draft agenda when I was asked to do this _intro_ - most of it 
 ### HOW WE USE GITHUB
  * 2FA
  * Examples
- ** An issue logging and tracking tool
- ** A project/sprint/process tracking tool
- ** As documentation
- ** As a knowledge base
+   * An issue logging and tracking tool
+   * A project/sprint/process tracking tool
+   * As documentation
+   * As a knowledge base
 
 ### GITHUB'S POWERFUL Features
  * Searching issues
