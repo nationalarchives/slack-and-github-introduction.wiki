@@ -6,3 +6,6 @@ This might become a useful resource for new team members as an introduction to s
 
 ***
 [Here's information about editing Github wikis](https://help.github.com/en/articles/editing-wiki-content)
+
+***
+* [[Learning and development day - February 2019]]
